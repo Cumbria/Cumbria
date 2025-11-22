@@ -22,11 +22,11 @@ I'm currently expanding my knowledge in server-side development and efficient sy
 
 ## Core Focus & Tech Stack
 ```txt
-Category  Key Technologies
-Backend  Node.js, Express.js (for building web servers and APIs)
-Language  TypeScript (for type safety and scalable code)
-Architecture  Focusing on Decoupled Systems (Microservices) over Monoliths
-DevOps  Learning NVM (Node Version Manager) and containerization concepts
+Category        Key Technologies
+Backend         Node.js, Express.js (for building web servers and APIs)
+Language        TypeScript (for type safety and scalable code)
+Architecture    Focusing on Decoupled Systems (Microservices) over Monoliths
+DevOps          Learning NVM (Node Version Manager) and containerization concepts
 ```
 
 ## Socials
